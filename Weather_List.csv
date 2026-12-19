@@ -1,34 +1,34 @@
-{'city': 'Seoul', 'temperature': -2.24, 'pressure': 1032, 'humidity': 64, 'description': "u'clear sky"}
-{'city': 'Washington, D.C.', 'temperature': 4.68, 'pressure': 1014, 'humidity': 97, 'description': "u'light rain"}
-{'city': 'Canberra', 'temperature': 15.73, 'pressure': 1024, 'humidity': 78, 'description': "u'overcast clouds"}
-{'city': 'Vienna', 'temperature': 9.97, 'pressure': 1008, 'humidity': 86, 'description': "u'clear sky"}
-{'city': 'Brussels', 'temperature': 10.03, 'pressure': 997, 'humidity': 84, 'description': "u'scattered clouds"}
-{'city': 'Ottawa', 'temperature': -0.12, 'pressure': 1010, 'humidity': 93, 'description': "u'light snow"}
-{'city': 'Prague', 'temperature': 2.77, 'pressure': 1007, 'humidity': 89, 'description': "u'overcast clouds"}
-{'city': 'Copenhagen', 'temperature': 6.06, 'pressure': 1005, 'humidity': 94, 'description': "u'broken clouds"}
-{'city': 'Tallinn', 'temperature': 2.01, 'pressure': 1016, 'humidity': 93, 'description': "u'overcast clouds"}
-{'city': 'Helsinki', 'temperature': 1.51, 'pressure': 1015, 'humidity': 97, 'description': "u'light intensity drizzle"}
-{'city': 'Paris', 'temperature': 9.83, 'pressure': 998, 'humidity': 87, 'description': "u'overcast clouds"}
-{'city': 'Berlin', 'temperature': 3.66, 'pressure': 1005, 'humidity': 92, 'description': "u'clear sky"}
-{'city': 'Athens', 'temperature': 12.5, 'pressure': 1025, 'humidity': 74, 'description': "u'clear sky"}
-{'city': 'Budapest', 'temperature': 7.25, 'pressure': 1015, 'humidity': 89, 'description': "u'clear sky"}
-{'city': 'Reykjavik', 'temperature': -2.19, 'pressure': 985, 'humidity': 69, 'description': "u'clear sky"}
-{'city': 'Dublin', 'temperature': 9.27, 'pressure': 1023, 'humidity': 85, 'description': "u'clear sky"}
-{'city': 'Jerusalem', 'temperature': 9.26, 'pressure': 1027, 'humidity': 80, 'description': "u'clear sky"}
-{'city': 'Rome', 'temperature': 4.98, 'pressure': 1022, 'humidity': 99, 'description': "u'scattered clouds"}
-{'city': 'Tokyo', 'temperature': 11.08, 'pressure': 1022, 'humidity': 51, 'description': "u'broken clouds"}
-{'city': 'iga', 'temperature': 7.52, 'pressure': 1026, 'humidity': 79, 'description': "u'scattered clouds"}
-{'city': 'Vilnius', 'temperature': 1.59, 'pressure': 1017, 'humidity': 98, 'description': "u'mist"}
-{'city': 'Luxembourg', 'temperature': 7.99, 'pressure': 999, 'humidity': 91, 'description': "u'overcast clouds"}
-{'city': 'Mexico City', 'temperature': 15.62, 'pressure': 1020, 'humidity': 70, 'description': "u'broken clouds"}
-{'city': 'Amsterdam', 'temperature': 9.93, 'pressure': 996, 'humidity': 90, 'description': "u'few clouds"}
-{'city': 'Wellington', 'temperature': 15.61, 'pressure': 1008, 'humidity': 91, 'description': "u'overcast clouds"}
-{'city': 'Oslo', 'temperature': 3.24, 'pressure': 1005, 'humidity': 93, 'description': "u'overcast clouds"}
-{'city': 'Warsaw', 'temperature': 2.21, 'pressure': 1012, 'humidity': 95, 'description': "u'broken clouds"}
-{'city': 'Lisbon', 'temperature': 16.53, 'pressure': 1014, 'humidity': 82, 'description': "u'scattered clouds"}
-{'city': 'Bratislava', 'temperature': 11.61, 'pressure': 1010, 'humidity': 70, 'description': "u'few clouds"}
-{'city': 'Ljubljana', 'temperature': 8.84, 'pressure': 1013, 'humidity': 97, 'description': "u'overcast clouds"}
-{'city': 'Madrid', 'temperature': 10.66, 'pressure': 1011, 'humidity': 90, 'description': "u'broken clouds"}
-{'city': 'holm', 'temperature': 0.8, 'pressure': 1020, 'humidity': 98, 'description': "u'overcast clouds"}
-{'city': 'Bern', 'temperature': 5.59, 'pressure': 1004, 'humidity': 90, 'description': "u'broken clouds"}
-{'city': 'Ankara', 'temperature': 2.06, 'pressure': 1031, 'humidity': 73, 'description': "u'clear sky"}
+{'city': 'Seoul', 'temperature': -3.24, 'pressure': 1031, 'humidity': 50, 'description': "u'clear sky"}
+{'city': 'Washington, D.C.', 'temperature': 1.19, 'pressure': 1012, 'humidity': 96, 'description': "u'snow"}
+{'city': 'Canberra', 'temperature': 11.94, 'pressure': 1025, 'humidity': 87, 'description': "u'clear sky"}
+{'city': 'Vienna', 'temperature': 11.59, 'pressure': 1001, 'humidity': 77, 'description': "u'few clouds"}
+{'city': 'Brussels', 'temperature': 10.57, 'pressure': 986, 'humidity': 81, 'description': "u'scattered clouds"}
+{'city': 'Ottawa', 'temperature': -4.46, 'pressure': 1019, 'humidity': 75, 'description': "u'overcast clouds"}
+{'city': 'Prague', 'temperature': 2.84, 'pressure': 1001, 'humidity': 94, 'description': "u'fog"}
+{'city': 'Copenhagen', 'temperature': 4.72, 'pressure': 996, 'humidity': 93, 'description': "u'broken clouds"}
+{'city': 'Tallinn', 'temperature': 2.31, 'pressure': 1005, 'humidity': 96, 'description': "u'light rain"}
+{'city': 'Helsinki', 'temperature': 1.73, 'pressure': 1006, 'humidity': 96, 'description': "u'light snow"}
+{'city': 'Paris', 'temperature': 10.67, 'pressure': 987, 'humidity': 80, 'description': "u'broken clouds"}
+{'city': 'Berlin', 'temperature': 6.54, 'pressure': 996, 'humidity': 89, 'description': "u'few clouds"}
+{'city': 'Athens', 'temperature': 14.9, 'pressure': 1023, 'humidity': 84, 'description': "u'clear sky"}
+{'city': 'Budapest', 'temperature': 9.26, 'pressure': 1007, 'humidity': 84, 'description': "u'light intensity shower rain"}
+{'city': 'Reykjavik', 'temperature': -3.19, 'pressure': 1001, 'humidity': 74, 'description': "u'scattered clouds"}
+{'city': 'Dublin', 'temperature': 7.91, 'pressure': 1019, 'humidity': 83, 'description': "u'broken clouds"}
+{'city': 'Jerusalem', 'temperature': 9.31, 'pressure': 1029, 'humidity': 59, 'description': "u'clear sky"}
+{'city': 'Rome', 'temperature': 4.26, 'pressure': 1022, 'humidity': 65, 'description': "u'clear sky"}
+{'city': 'Tokyo', 'temperature': 9.47, 'pressure': 1020, 'humidity': 82, 'description': "u'overcast clouds"}
+{'city': 'iga', 'temperature': 8.84, 'pressure': 1022, 'humidity': 78, 'description': "u'overcast clouds"}
+{'city': 'Vilnius', 'temperature': 2.66, 'pressure': 1007, 'humidity': 94, 'description': "u'overcast clouds"}
+{'city': 'Luxembourg', 'temperature': 7.44, 'pressure': 989, 'humidity': 94, 'description': "u'overcast clouds"}
+{'city': 'Mexico City', 'temperature': 15.53, 'pressure': 1021, 'humidity': 56, 'description': "u'scattered clouds"}
+{'city': 'Amsterdam', 'temperature': 9.19, 'pressure': 985, 'humidity': 95, 'description': "u'broken clouds"}
+{'city': 'Wellington', 'temperature': 14.42, 'pressure': 1003, 'humidity': 65, 'description': "u'broken clouds"}
+{'city': 'Oslo', 'temperature': 1.68, 'pressure': 998, 'humidity': 82, 'description': "u'snow"}
+{'city': 'Warsaw', 'temperature': 6.73, 'pressure': 1002, 'humidity': 85, 'description': "u'overcast clouds"}
+{'city': 'Lisbon', 'temperature': 14.65, 'pressure': 1014, 'humidity': 71, 'description': "u'few clouds"}
+{'city': 'Bratislava', 'temperature': 12.66, 'pressure': 1002, 'humidity': 71, 'description': "u'broken clouds"}
+{'city': 'Ljubljana', 'temperature': 9.71, 'pressure': 1007, 'humidity': 94, 'description': "u'fog"}
+{'city': 'Madrid', 'temperature': 12.21, 'pressure': 1004, 'humidity': 69, 'description': "u'clear sky"}
+{'city': 'holm', 'temperature': 0.92, 'pressure': 1014, 'humidity': 93, 'description': "u'snow"}
+{'city': 'Bern', 'temperature': 5.78, 'pressure': 997, 'humidity': 94, 'description': "u'moderate rain"}
+{'city': 'Ankara', 'temperature': 3.83, 'pressure': 1029, 'humidity': 67, 'description': "u'overcast clouds"}
